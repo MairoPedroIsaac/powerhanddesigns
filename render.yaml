@@ -13,4 +13,4 @@ services:
       - key: EMAIL_HOST_USER
         value: mosesaugustine25@gmail.com
       - key: EMAIL_HOST_PASSWORD
-        value: "xozd zcph fbwu iqvx"
+        sync: false
