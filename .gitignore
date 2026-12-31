@@ -1,24 +1,19 @@
-# .gitignore
+# Dependencies and builds
+/node_modules
+/.next/
+/out/
+/.netlify
+/lib/generated/
+*.tsbuildinfo
+next-env.d.ts
 
-# Django
-*.pyc
-*__pycache__/
-db.sqlite3
+# Secrets: never commit these
+.env*
+!.env.example
 
-# Environment variables
-.env
-.env.local
-
-# IDE files
+# Logs and editor files
+npm-debug.log*
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS files
 .DS_Store
 Thumbs.db
-
-# Static files (if collected)
-/staticfiles/
-/media/
