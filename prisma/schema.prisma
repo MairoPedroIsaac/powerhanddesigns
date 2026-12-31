@@ -1,0 +1,49 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../lib/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+/// Which form it came from: the main site, or one of the two Collective forms.
+enum EnquiryKind {
+  CONTACT
+  APPLICATION
+  BRIEF
+}
+
+enum EnquiryStatus {
+  NEW
+  CONTACTED
+  DONE
+}
+
+model Enquiry {
+  id        String        @id @default(cuid())
+  kind      EnquiryKind
+  status    EnquiryStatus @default(NEW)
+  name      String
+  email     String
+  company   String?
+  topic     String?
+  makes     String?
+  workLink  String?
+  message   String?
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+
+  @@index([createdAt])
+  @@index([status, createdAt])
+}
+
+/// Recent form posts and admin sign-in attempts, kept briefly to slow down spam and guessing.
+model Attempt {
+  id        String   @id @default(cuid())
+  key       String
+  createdAt DateTime @default(now())
+
+  @@index([key, createdAt])
+  @@index([createdAt])
+}

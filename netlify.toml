@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# The live site also brings the database tables up to date.
+[context.production]
+  command = "npm run db:deploy && npm run build"
