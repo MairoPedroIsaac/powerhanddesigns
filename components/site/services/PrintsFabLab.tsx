@@ -17,7 +17,7 @@ export default function PrintsFabLab() {
       <div className="cs-grid" style={{ marginTop: "0" }}>
         <figure className="cap" style={{ gridColumn: "span 6", "--ar": "4/5" }}>
           <img
-            src="/assets/booth.jpg"
+            src="/assets/booth.webp"
             alt="A finished black and yellow trade booth at an exhibition, with an installer fitting the last light"
             loading="lazy"
             style={{ objectPosition: "50% 50%" }}

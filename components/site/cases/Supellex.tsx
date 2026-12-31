@@ -49,7 +49,7 @@ export default function Supellex() {
           />
         </figure>
         <figure style={{ gridColumn: "span 3" }}>
-          <img src="/assets/sx-ad.jpg" alt="Supellex advert: Own your space, RWF 100,000" loading="lazy" />
+          <img src="/assets/sx-ad.webp" alt="Supellex advert: Own your space, RWF 100,000" loading="lazy" />
         </figure>
         <figure style={{ gridColumn: "span 3" }}>
           <img src="/assets/sx-tote.jpg" alt="Person carrying a Supellex tote bag" loading="lazy" />

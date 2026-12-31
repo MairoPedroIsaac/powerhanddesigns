@@ -36,20 +36,20 @@ export default function BellaInc() {
       <div className="cs-grid">
         <figure style={{ gridColumn: "span 7" }}>
           <img
-            src="/assets/bella-spec.jpg"
+            src="/assets/bella-spec.webp"
             alt="Bella Inc sign drawing: 2000 by 1800 millimetre panel on two posts"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 5" }}>
           <img
-            src="/assets/bella-box.jpg"
+            src="/assets/bella-box.webp"
             alt="White and green presentation box with the Bella Inc logo"
             loading="lazy"
           />
         </figure>
       </div>
-      <img className="f-src" data-for="bella" src="/assets/bella-sign.jpg" alt="" />
+      <img className="f-src" loading="lazy" data-for="bella" src="/assets/bella-sign.jpg" alt="" />
     </article>
   );
 }

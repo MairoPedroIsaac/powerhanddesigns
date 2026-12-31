@@ -146,6 +146,16 @@ export function createDeck(openCase: (id: string) => void) {
     },
     { threshold: 0.35 },
   ).observe(deck);
+
+  // Fetch the background pictures shortly before the deck is reached, so each one is ready when its card is on top.
+  new IntersectionObserver(
+    ([e], io) => {
+      if (!e.isIntersecting) return;
+      $$<HTMLImageElement>(".f-src").forEach((i) => (i.loading = "eager"));
+      io.disconnect();
+    },
+    { rootMargin: "1200px 0px" },
+  ).observe(section);
   paint();
 
   return { pause, resume: () => visible && autoFlip() };

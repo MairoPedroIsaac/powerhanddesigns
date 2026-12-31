@@ -15,14 +15,14 @@ export default function CaseLibrary() {
   return (
     <div className="case-store" hidden>
       <div className="f-srcs">
-        <img className="f-src" data-for="supellex" src="/assets/sx-board.jpg" alt="" />
-        <img className="f-src" data-for="cubicle" src="/assets/cb-friends.jpg" alt="" />
-        <img className="f-src" data-for="nardopay" src="/assets/np-hoard.jpg" alt="" />
-        <img className="f-src" data-for="vantage" src="/assets/vt-cover.jpg" alt="" />
-        <img className="f-src" data-for="growing" src="/assets/gm-cover.jpg" alt="" />
-        <img className="f-src" data-for="lekki" src="/assets/ll-band.jpg" alt="" />
-        <img className="f-src" data-for="gwarimpa" src="/assets/gw-cards.jpg" alt="" />
-        <img className="f-src" data-for="nome" src="/assets/nm-mic.jpg" alt="" />
+        <img className="f-src" loading="lazy" data-for="supellex" src="/assets/sx-board.jpg" alt="" />
+        <img className="f-src" loading="lazy" data-for="cubicle" src="/assets/cb-friends.webp" alt="" />
+        <img className="f-src" loading="lazy" data-for="nardopay" src="/assets/np-hoard.webp" alt="" />
+        <img className="f-src" loading="lazy" data-for="vantage" src="/assets/vt-cover.jpg" alt="" />
+        <img className="f-src" loading="lazy" data-for="growing" src="/assets/gm-cover.webp" alt="" />
+        <img className="f-src" loading="lazy" data-for="lekki" src="/assets/ll-band.webp" alt="" />
+        <img className="f-src" loading="lazy" data-for="gwarimpa" src="/assets/gw-cards.webp" alt="" />
+        <img className="f-src" loading="lazy" data-for="nome" src="/assets/nm-mic.webp" alt="" />
       </div>
       <BrandIdentity />
       <PrintsFabLab />

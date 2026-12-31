@@ -56,7 +56,7 @@ export default function WaitingScene() {
       <div className="vis">
         <div className="panel prod">
           <img
-            src="/assets/sw-poster.jpg"
+            src="/assets/sw-poster.webp"
             alt="Product film of the Powerhand Smart Waiting Space: a steel and glass shelter with a solar roof, oak bench, charging point and a glowing brand screen"
           />
           <video src="/assets/sw-film.mp4" muted loop playsInline preload="auto" aria-hidden="true" />

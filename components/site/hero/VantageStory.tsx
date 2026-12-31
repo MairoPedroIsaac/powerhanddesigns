@@ -188,7 +188,7 @@ export default function VantageStory() {
         <img className="cut t" src="/assets/vh-office.jpg" alt="" />
         <img className="cut t" src="/assets/vh-paper.jpg" alt="" />
         <img className="cut t" src="/assets/vh-car.jpg" alt="" />
-        <img className="cut t" src="/assets/vh-books.jpg" alt="" />
+        <img className="cut t" src="/assets/vh-books.webp" alt="" />
         <img className="cut t" src="/assets/vh-hat.jpg" alt="" />
         <img className="cut t last" src="/assets/vh-bill.jpg" alt="" />
       </div>

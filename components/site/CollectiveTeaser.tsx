@@ -35,16 +35,16 @@ export default function CollectiveTeaser() {
             </svg>
             <div className="orbit" aria-hidden="true">
               <i className="o-face" style={{ "--x": "50.0%", "--y": "11.0%", "--s": "19%", "--d": "-0.0s" }}>
-                <img src="/assets/cf1.jpg" alt="" loading="lazy" />
+                <img src="/assets/cf1.webp" alt="" loading="lazy" />
               </i>
               <i className="o-face" style={{ "--x": "69.5%", "--y": "16.2%", "--s": "15%", "--d": "-0.4s" }}>
-                <img src="/assets/cf2.jpg" alt="" loading="lazy" />
+                <img src="/assets/cf2.webp" alt="" loading="lazy" />
               </i>
               <i className="o-face" style={{ "--x": "83.8%", "--y": "30.5%", "--s": "17%", "--d": "-0.8s" }}>
-                <img src="/assets/cf3.jpg" alt="" loading="lazy" />
+                <img src="/assets/cf3.webp" alt="" loading="lazy" />
               </i>
               <i className="o-face" style={{ "--x": "89.0%", "--y": "50.0%", "--s": "14%", "--d": "-1.2s" }}>
-                <img src="/assets/cf4.jpg" alt="" loading="lazy" />
+                <img src="/assets/cf4.webp" alt="" loading="lazy" />
               </i>
               <i className="o-face" style={{ "--x": "83.8%", "--y": "69.5%", "--s": "20%", "--d": "-1.6s" }}>
                 <img src="/assets/cf5.jpg" alt="" loading="lazy" />
@@ -53,7 +53,7 @@ export default function CollectiveTeaser() {
                 <img src="/assets/cf6.jpg" alt="" loading="lazy" />
               </i>
               <i className="o-face" style={{ "--x": "50.0%", "--y": "89.0%", "--s": "16%", "--d": "-2.4s" }}>
-                <img src="/assets/cf7.jpg" alt="" loading="lazy" />
+                <img src="/assets/cf7.webp" alt="" loading="lazy" />
               </i>
               <i className="o-face" style={{ "--x": "30.5%", "--y": "83.8%", "--s": "14%", "--d": "-2.8s" }}>
                 <img src="/assets/cf8.jpg" alt="" loading="lazy" />
@@ -62,7 +62,7 @@ export default function CollectiveTeaser() {
                 <img src="/assets/cf9.jpg" alt="" loading="lazy" />
               </i>
               <i className="o-face" style={{ "--x": "11.0%", "--y": "50.0%", "--s": "15%", "--d": "-3.6s" }}>
-                <img src="/assets/cf10.jpg" alt="" loading="lazy" />
+                <img src="/assets/cf10.webp" alt="" loading="lazy" />
               </i>
               <i className="o-face" style={{ "--x": "16.2%", "--y": "30.5%", "--s": "16%", "--d": "-4.0s" }}>
                 <img src="/assets/cf12.jpg" alt="" loading="lazy" />

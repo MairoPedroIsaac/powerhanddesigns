@@ -28,7 +28,7 @@ export default function CollectiveScene() {
       <div className="vis">
         <div className="circle">
           <img
-            src="/assets/ccert.jpg"
+            src="/assets/ccert.webp"
             alt="A Powerhand Collective graduate receiving her certificate of completion"
             style={{ objectPosition: "50% 38%" }}
           />

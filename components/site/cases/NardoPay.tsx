@@ -12,7 +12,7 @@ export default function NardoPay() {
       </div>
       <figure className="cs-wide">
         <img
-          src="/assets/np-cover.jpg"
+          src="/assets/np-cover.webp"
           alt="NardoPay campaign: a young woman holds out a phone showing RWF 312,500 beside the word paid, with a RWF 48,000 received note"
           loading="lazy"
         />
@@ -37,42 +37,42 @@ export default function NardoPay() {
       <div className="cs-grid">
         <figure style={{ gridColumn: "span 12", aspectRatio: "3/1" }}>
           <img
-            src="/assets/np-hoard.jpg"
+            src="/assets/np-hoard.webp"
             alt="Street hoarding: Get paid. Keep going., with the NardoPay symbol and smiling young people"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 12", aspectRatio: "1800/743", background: "#fff" }}>
           <img
-            src="/assets/np-social.jpg"
+            src="/assets/np-social.webp"
             alt="Three social posts: Get paid from anywhere, Join the first 1,000, and Accept local payments from anywhere in Africa"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 6" }}>
           <img
-            src="/assets/np-app.jpg"
+            src="/assets/np-app.webp"
             alt="Three NardoPay app screens: balance, a new payment link and You got paid RWF 48,000"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 6" }}>
           <img
-            src="/assets/np-stall.jpg"
+            src="/assets/np-stall.webp"
             alt="A seller at a market stall beside a Scan to pay sign"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 12", aspectRatio: "1740/1043", background: "#fff" }}>
           <img
-            src="/assets/np-stories.jpg"
+            src="/assets/np-stories.webp"
             alt="Three story cards: Notes sold. Lunch sorted., Ship it. Bill it. Sleep., and The drop sold out."
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 6" }}>
           <img
-            src="/assets/np-shelter.jpg"
+            src="/assets/np-shelter.webp"
             alt="Bus shelter poster: Your side hustle, paid."
             loading="lazy"
             style={{ objectPosition: "45% 50%" }}
@@ -80,14 +80,14 @@ export default function NardoPay() {
         </figure>
         <figure style={{ gridColumn: "span 6" }}>
           <img
-            src="/assets/np-bill.jpg"
+            src="/assets/np-bill.webp"
             alt="Roadside billboard: Get paid from anywhere in Africa"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 12", aspectRatio: "1800/406", background: "#F5F6F7" }}>
           <img
-            src="/assets/np-cards2.jpg"
+            src="/assets/np-cards2.webp"
             alt="Three NardoPay cards: personal in charcoal, business in white, virtual in teal"
             loading="lazy"
           />

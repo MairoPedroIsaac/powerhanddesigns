@@ -12,7 +12,7 @@ export default function LekkiLagos() {
       </div>
       <figure className="cs-wide">
         <img
-          src="/assets/ll-kit.jpg"
+          src="/assets/ll-kit.webp"
           alt="LekkiLagos stationery in yellow, white and charcoal"
           loading="lazy"
         />
@@ -40,7 +40,7 @@ export default function LekkiLagos() {
         </figure>
         <figure style={{ gridColumn: "span 6" }}>
           <img
-            src="/assets/ll-idea.jpg"
+            src="/assets/ll-idea.webp"
             alt="Diagram of the mark: a location pin holding two letter Ls"
             loading="lazy"
             style={{ objectFit: "contain", background: "#fff" }}
@@ -55,7 +55,7 @@ export default function LekkiLagos() {
           />
         </figure>
         <figure style={{ gridColumn: "span 6" }}>
-          <img src="/assets/ll-logo.jpg" alt="LekkiLagos.ng logo in yellow on charcoal" loading="lazy" />
+          <img src="/assets/ll-logo.webp" alt="LekkiLagos.ng logo in yellow on charcoal" loading="lazy" />
         </figure>
       </div>
     </article>

@@ -57,6 +57,7 @@ export default function Portfolio() {
               data-line="A stacked-plank S that makes buying furniture feel certain."
             >
               <img
+                loading="lazy"
                 src="/assets/sx-label.jpg"
                 alt="Woven Supellex label stitched into a linen and oak chair"
               />
@@ -76,6 +77,7 @@ export default function Portfolio() {
               data-line="Kigali is a city of hills, and every hill has its view. Vantage helps people find theirs."
             >
               <img
+                loading="lazy"
                 src="/assets/vt-bill.jpg"
                 alt="Vantage Properties billboard reading Find your vantage, above Kigali hills at sunset"
               />
@@ -95,7 +97,8 @@ export default function Portfolio() {
               data-line="Two people, one payment: getting paid from a phone, said like a text to a friend."
             >
               <img
-                src="/assets/np-cover.jpg"
+                loading="lazy"
+                src="/assets/np-cover.webp"
                 alt="NardoPay campaign: a young woman holds out a phone showing her balance beside the word paid on a white background"
                 style={{ objectPosition: "80% 50%" }}
               />
@@ -115,7 +118,8 @@ export default function Portfolio() {
               data-line="A keyhole that opens for young Africans."
             >
               <img
-                src="/assets/cb-poster.jpg"
+                loading="lazy"
+                src="/assets/cb-poster.webp"
                 alt="Green Cubicle Africa poster: a smiling young woman framed by the white keyhole mark"
                 style={{ objectPosition: "50% 30%" }}
               />
@@ -135,7 +139,8 @@ export default function Portfolio() {
               data-line="A brand that delights a child and reassures a parent in one glance."
             >
               <img
-                src="/assets/gm-booth.jpg"
+                loading="lazy"
+                src="/assets/gm-booth.webp"
                 alt="Growing Minds exhibition stand: Every child has the power to grow"
               />
               <figcaption>
@@ -153,7 +158,7 @@ export default function Portfolio() {
               data-title="LekkiLagos.ng"
               data-line="Two letter Ls held inside a location pin."
             >
-              <img src="/assets/ll-kit.jpg" alt="LekkiLagos stationery in yellow, white and charcoal" />
+              <img loading="lazy" src="/assets/ll-kit.webp" alt="LekkiLagos stationery in yellow, white and charcoal" />
               <figcaption>
                 <span className="chip">Open case ↗</span>
                 <span className="mono">06</span>
@@ -170,6 +175,7 @@ export default function Portfolio() {
               data-line="A G that turns into a map pin. Get seen!"
             >
               <img
+                loading="lazy"
                 src="/assets/gw-sign.jpg"
                 alt="Round red Gwarimpa.ng sign projecting from a wall"
                 style={{ objectPosition: "50% 40%" }}
@@ -190,7 +196,8 @@ export default function Portfolio() {
               data-line="A video production identity. No bad shots."
             >
               <img
-                src="/assets/nm-shirt.jpg"
+                loading="lazy"
+                src="/assets/nm-shirt.webp"
                 alt="Camera operator wearing a black Nome T-shirt"
                 style={{ objectPosition: "50% 30%" }}
               />
@@ -210,6 +217,7 @@ export default function Portfolio() {
               data-line="A roadside sign for a Rwandan rose grower, readable at driving speed."
             >
               <img
+                loading="lazy"
                 src="/assets/bella-sign.jpg"
                 alt="Bella Inc Ltd roadside sign with a red flower mark, beside a tree-lined road"
                 style={{ objectPosition: "35% 50%" }}

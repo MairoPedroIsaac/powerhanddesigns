@@ -16,7 +16,7 @@ export default function BrandIdentity() {
       </div>
       <figure className="cs-wide">
         <img
-          src="/assets/ll-kit.jpg"
+          src="/assets/ll-kit.webp"
           alt="LekkiLagos.ng brand kit: stationery, cards and merchandise in yellow, white and charcoal"
           loading="lazy"
         />

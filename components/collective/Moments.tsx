@@ -16,7 +16,7 @@ export default function Moments() {
           </figure>
           <figure style={{ gridColumn: "3/span 3", gridRow: "1/span 1" }}>
             <img
-              src="/assets/ccohort.jpg"
+              src="/assets/ccohort.webp"
               alt="Powerhand Collective members at the Collective showcase"
               style={{ objectPosition: "50% 40%" }}
             />
@@ -58,14 +58,14 @@ export default function Moments() {
           </figure>
           <figure style={{ gridColumn: "9/span 2", gridRow: "1/span 1" }}>
             <img
-              src="/assets/ccert.jpg"
+              src="/assets/ccert.webp"
               alt="A graduate receiving her certificate of completion"
               style={{ objectPosition: "50% 30%" }}
             />
             <figcaption>Certificate day</figcaption>
           </figure>
           <figure style={{ gridColumn: "8/span 2", gridRow: "2/span 1" }}>
-            <img src="/assets/ccohort.jpg" alt="" style={{ objectPosition: "85% 45%" }} />
+            <img src="/assets/ccohort.webp" alt="" style={{ objectPosition: "85% 45%" }} />
           </figure>
           <a className="ft ft-you" href="#apply" style={{ gridColumn: "10/span 1", gridRow: "2/span 1" }}>
             <span>+</span>

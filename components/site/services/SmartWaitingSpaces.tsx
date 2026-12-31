@@ -20,7 +20,7 @@ export default function SmartWaitingSpaces() {
       <figure className="cs-wide">
         <video
           src="/assets/sw-film.mp4"
-          poster="/assets/sw-poster.jpg"
+          poster="/assets/sw-poster.webp"
           muted
           loop
           playsInline
@@ -63,7 +63,7 @@ export default function SmartWaitingSpaces() {
           <div className="cs-grid" style={{ marginTop: "0" }}>
             <figure className="cap" style={{ gridColumn: "span 4", "--ar": "4/5" }}>
               <img
-                src="/assets/sw-product.jpg"
+                src="/assets/sw-product.webp"
                 alt="Studio render of the Smart Waiting Space: solar roof, wooden bench, charging post and brand screen"
                 loading="lazy"
                 style={{ objectPosition: "50% 50%" }}
@@ -72,7 +72,7 @@ export default function SmartWaitingSpaces() {
             </figure>
             <figure className="cap" style={{ gridColumn: "span 4", "--ar": "4/5" }}>
               <img
-                src="/assets/sw-market.jpg"
+                src="/assets/sw-market.webp"
                 alt="Render of the waiting space at a busy market, with people resting on the bench"
                 loading="lazy"
                 style={{ objectPosition: "50% 50%" }}
@@ -81,7 +81,7 @@ export default function SmartWaitingSpaces() {
             </figure>
             <figure className="cap" style={{ gridColumn: "span 4", "--ar": "4/5" }}>
               <img
-                src="/assets/sw-school.jpg"
+                src="/assets/sw-school.webp"
                 alt="Render of the waiting space outside a school, with pupils and parents waiting"
                 loading="lazy"
                 style={{ objectPosition: "62% 50%" }}

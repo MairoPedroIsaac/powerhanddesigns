@@ -19,10 +19,10 @@ export default function CollectiveHero() {
       </div>
       <div className="mark">
         <div className="c">
-          <img src="/assets/cp-0.jpg" alt="A Collective graduate smiling on certificate day" />
+          <img src="/assets/cp-0.webp" alt="A Collective graduate smiling on certificate day" />
         </div>
         <div className="bar">
-          <img src="/assets/cp-1.jpg" alt="Collective members standing together at the Collective showcase" />
+          <img src="/assets/cp-1.webp" alt="Collective members standing together at the Collective showcase" />
         </div>
         <div className="bar b2">
           <img

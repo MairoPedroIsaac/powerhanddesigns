@@ -38,14 +38,14 @@ export default function Vantage() {
       <div className="cs-grid">
         <figure style={{ gridColumn: "span 12", aspectRatio: "1800/640", background: "#F5F5F3" }}>
           <img
-            src="/assets/vt-logo.jpg"
+            src="/assets/vt-logo.webp"
             alt="The Vantage Properties logo in black on off-white"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 12", aspectRatio: "1800/607" }}>
           <img
-            src="/assets/vt-pattern.jpg"
+            src="/assets/vt-pattern.webp"
             alt="The black and white Vantage pattern made from the two shapes of the mark"
             loading="lazy"
           />
@@ -62,21 +62,21 @@ export default function Vantage() {
         </figure>
         <figure style={{ gridColumn: "span 6" }}>
           <img
-            src="/assets/vt-sale.jpg"
+            src="/assets/vt-sale.webp"
             alt="A green Vantage For sale board on a stone wall"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 12", aspectRatio: "1800/863" }}>
           <img
-            src="/assets/vt-hoard.jpg"
+            src="/assets/vt-hoard.webp"
             alt="Oxblood site hoarding: New homes in Kimihurura"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 6" }}>
           <img
-            src="/assets/vt-desk.jpg"
+            src="/assets/vt-desk.webp"
             alt="A calm reception: off-white logo on a green wall and the pattern cut into the desk"
             loading="lazy"
           />
@@ -90,14 +90,14 @@ export default function Vantage() {
         </figure>
         <figure style={{ gridColumn: "span 6" }}>
           <img
-            src="/assets/vt-brochure.jpg"
+            src="/assets/vt-brochure.webp"
             alt="Three brochures by colour: Homes to rent, New homes, Selling with us"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 6" }}>
           <img
-            src="/assets/vt-web.jpg"
+            src="/assets/vt-web.webp"
             alt="The Vantage website: Find your vantage, with a Search homes button"
             loading="lazy"
           />

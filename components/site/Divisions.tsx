@@ -30,7 +30,7 @@ export default function Divisions() {
             <span className="rl">
               Strategy, identity and launch. <b>From $900</b>
             </span>
-            <img className="ri" src="/assets/ll-kit.jpg" alt="" style={{ objectPosition: "50% 50%" }} />
+            <img className="ri" src="/assets/ll-kit.webp" alt="" style={{ objectPosition: "50% 50%" }} />
           </div>
           <div
             className="row reveal"
@@ -48,7 +48,7 @@ export default function Divisions() {
             <span className="rl">
               Booths, signs and large prints. <b>From $80</b>
             </span>
-            <img className="ri" src="/assets/booth.jpg" alt="" style={{ objectPosition: "50% 45%" }} />
+            <img className="ri" src="/assets/booth.webp" alt="" style={{ objectPosition: "50% 45%" }} />
           </div>
           <div
             className="row reveal"
@@ -68,7 +68,7 @@ export default function Divisions() {
             <span className="rl">
               Solar shelters with a brand screen. <b>See the prototype</b>
             </span>
-            <img className="ri" src="/assets/sw-poster.jpg" alt="" style={{ objectPosition: "50% 55%" }} />
+            <img className="ri" src="/assets/sw-poster.webp" alt="" style={{ objectPosition: "50% 55%" }} />
           </div>
           <div
             className="row reveal"

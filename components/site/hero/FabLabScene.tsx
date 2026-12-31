@@ -29,7 +29,7 @@ export default function FabLabScene() {
       <div className="vis">
         <div className="frame">
           <img
-            src="/assets/booth.jpg"
+            src="/assets/booth.webp"
             alt="A finished black and yellow trade show booth at an exhibition, with an installer fitting the last light"
           />
         </div>

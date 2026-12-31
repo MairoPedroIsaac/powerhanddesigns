@@ -7,7 +7,7 @@ export default function BrandPawPopup() {
         </button>{" "}
         <img
           className="bp-man"
-          src="/assets/bp-mascot.png"
+          src="/assets/bp-mascot.webp"
           alt="Brand Podolsky, the BrandPaw mascot, holding a tablet beside the BrandPaw badge"
         />
         <div className="bp-txt">

@@ -13,7 +13,7 @@ export default function TheCubicleAfrica() {
       </div>
       <figure className="cs-wide" style={{ aspectRatio: "3/2" }}>
         <img
-          src="/assets/cb-friends.jpg"
+          src="/assets/cb-friends.webp"
           alt="Four young friends laughing around a laptop on campus steps, with the line Bring your friends in"
           loading="lazy"
         />
@@ -37,28 +37,28 @@ export default function TheCubicleAfrica() {
       <div className="cs-grid">
         <figure style={{ gridColumn: "span 4", aspectRatio: "4/5" }}>
           <img
-            src="/assets/cb-poster.jpg"
+            src="/assets/cb-poster.webp"
             alt="Green poster: a smiling young woman inside the keyhole, There’s a way in"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 4", aspectRatio: "4/5" }}>
           <img
-            src="/assets/cb-tote.jpg"
+            src="/assets/cb-tote.webp"
             alt="A student on campus carrying a white tote with the keyhole mark"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 4", aspectRatio: "4/5" }}>
           <img
-            src="/assets/cb-phone.jpg"
+            src="/assets/cb-phone.webp"
             alt="Two phones showing opportunities open right now and a Find yours screen"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 6", aspectRatio: "3/2" }}>
           <img
-            src="/assets/cb-knot.jpg"
+            src="/assets/cb-knot.webp"
             alt="The Cubicle Africa woven knot pattern in green lines on black"
             loading="lazy"
           />
@@ -72,21 +72,21 @@ export default function TheCubicleAfrica() {
         </figure>
         <figure style={{ gridColumn: "span 12", aspectRatio: "2/1" }}>
           <img
-            src="/assets/cb-set.jpg"
+            src="/assets/cb-set.webp"
             alt="Three notebooks covered in The Cubicle Africa patterns, in green, tiles and black"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 8", aspectRatio: "3/2" }}>
           <img
-            src="/assets/cb-cards.jpg"
+            src="/assets/cb-cards.webp"
             alt="Green and white Cubicle Africa business cards"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 4", aspectRatio: "3/4" }}>
           <img
-            src="/assets/cb-book.jpg"
+            src="/assets/cb-book.webp"
             alt="Green notebook with the white keyhole mark and a black elastic band"
             loading="lazy"
           />

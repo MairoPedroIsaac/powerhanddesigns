@@ -13,7 +13,7 @@ export default function GrowingMinds() {
       <figure className="cs-wide">
         <img
           style={{ objectPosition: "50% 0%" }}
-          src="/assets/gm-cover.jpg"
+          src="/assets/gm-cover.webp"
           alt="Growing Minds brand guideline cover with two children holding books"
           loading="lazy"
         />
@@ -37,17 +37,17 @@ export default function GrowingMinds() {
       <div className="cs-grid">
         <figure style={{ gridColumn: "span 7" }}>
           <img
-            src="/assets/gm-booth.jpg"
+            src="/assets/gm-booth.webp"
             alt="Growing Minds exhibition stand: Every child has the power to grow"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 5" }}>
-          <img src="/assets/gm-tote.jpg" alt="White tote bag with the Growing Minds logo" loading="lazy" />
+          <img src="/assets/gm-tote.webp" alt="White tote bag with the Growing Minds logo" loading="lazy" />
         </figure>
         <figure style={{ gridColumn: "span 12" }}>
           <img
-            src="/assets/gm-web.jpg"
+            src="/assets/gm-web.webp"
             alt="Laptop showing the Growing Minds website: Learning is our super power"
             loading="lazy"
           />
@@ -57,14 +57,14 @@ export default function GrowingMinds() {
         </figure>
         <figure style={{ gridColumn: "span 4" }}>
           <img
-            src="/assets/gm-ad.jpg"
+            src="/assets/gm-ad.webp"
             alt="Growing Minds advert: Come learn, play and grow with us"
             loading="lazy"
           />
         </figure>
         <figure style={{ gridColumn: "span 4" }}>
           <img
-            src="/assets/gm-stat.jpg"
+            src="/assets/gm-stat.webp"
             alt="Growing Minds letterhead, envelope and business card"
             loading="lazy"
           />

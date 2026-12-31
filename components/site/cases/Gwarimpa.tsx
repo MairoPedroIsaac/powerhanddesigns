@@ -11,7 +11,7 @@ export default function Gwarimpa() {
         </p>
       </div>
       <figure className="cs-wide">
-        <img src="/assets/gw-cards.jpg" alt="Gwarimpa.ng business cards in white and red" loading="lazy" />
+        <img src="/assets/gw-cards.webp" alt="Gwarimpa.ng business cards in white and red" loading="lazy" />
       </figure>
       <div className="cs-why">
         <div>
@@ -38,7 +38,7 @@ export default function Gwarimpa() {
           />
         </figure>
         <figure style={{ gridColumn: "span 6" }}>
-          <img src="/assets/gw-poster.jpg" alt="Framed Gwarimpa.ng poster: Get seen!" loading="lazy" />
+          <img src="/assets/gw-poster.webp" alt="Framed Gwarimpa.ng poster: Get seen!" loading="lazy" />
         </figure>
       </div>
     </article>
